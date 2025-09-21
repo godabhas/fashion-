@@ -244,9 +244,9 @@
   
 }
 .ana{
-    height: 688px;
-    width:900px;
-    margin-top: 50px;
+    height: 100%;
+    width:50%;
+    /* margin-top: 50px; */
     
 }
 span{
@@ -505,9 +505,12 @@ width: 200px;
     font-size: 20px;
 }
     .ana{
-    height: 338px;
-    width: 200px;
-    margin-top: 80px;
+    height: 100%;
+    width: 60%;
+    
+    }
+    .pay{
+        height: 300px;
     }
     .pay p{
         font-size: 10px;
